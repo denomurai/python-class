@@ -33,3 +33,8 @@ print(number)
 
 number.pop(3)
 print(number)
+
+
+my_list=["Alex","Mike",[10,20,["Apple","Mango",["Jane","Mary"]],30],True,False]
+
+print(my_list[2][2][2][1])
