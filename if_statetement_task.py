@@ -3,7 +3,7 @@
 x= int(input("Enter a number:"))
 y=int(input("Enter a number:"))
 z=int(input("Enter a number:"))
-if x>y and a>z:
+if x>y and x>z:
     print(x,"is the largest amongest the three values",y,z)
 elif y>z and y>x:
     print(y,"is the largest amongest the three values",x,z)
