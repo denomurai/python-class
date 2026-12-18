@@ -1,10 +1,7 @@
 # Write a program that displays a numbers 1 to 50 inside a list.
 print("a program that displays a numbers 1 to 50 inside a list")
 x = list(range(1,51))
-lst=[]
-for i in x:
-    lst.append(i)
-print(lst)
+print(x)
 # From 1 above display the ones divisible by 7 or 5 inside a list.
 print("\nFrom above display the ones divisible by 7 or 5 inside a list.")
 lst1=[]
