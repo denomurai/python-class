@@ -17,8 +17,8 @@ z=0
 for i in num1:
     
     x=x+i
-    z=z+1
-y=x/z
+    
+y=x/len(num1)
 
 print(f"sum is: {x} ")
 print(f"Average is: {y}")
